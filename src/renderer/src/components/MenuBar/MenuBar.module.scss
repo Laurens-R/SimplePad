@@ -1,0 +1,35 @@
+.menuBar {
+  display: flex;
+  align-items: center;
+  height: 36px;
+  background: var(--sp-menubar-bg);
+  border-bottom: 1px solid var(--sp-border);
+  padding: 0 6px;
+  flex-shrink: 0;
+  gap: 2px;
+}
+
+.menuItem {
+  position: relative;
+}
+
+.menuBtn {
+  display: flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 10px;
+  font-size: 13px;
+  font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  color: var(--sp-text);
+  border-radius: var(--sp-radius);
+  transition: background 0.1s;
+  letter-spacing: 0.01em;
+
+  &:hover {
+    background: var(--sp-menubar-item-hover);
+  }
+
+  &.active {
+    background: var(--sp-menubar-item-active);
+  }
+}

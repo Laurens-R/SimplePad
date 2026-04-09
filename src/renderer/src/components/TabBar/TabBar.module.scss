@@ -1,0 +1,46 @@
+.tabBar {
+  display: flex;
+  align-items: stretch;
+  height: 36px;
+  background: var(--sp-titlebar-bg);
+  border-bottom: 1px solid var(--sp-border);
+  overflow: hidden;
+  -webkit-app-region: drag;
+}
+
+.tabList {
+  display: flex;
+  align-items: stretch;
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-app-region: no-drag;
+
+  /* Hide scrollbar but allow scrolling */
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.newTabBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  flex-shrink: 0;
+  color: var(--sp-text-secondary);
+  border-left: 1px solid var(--sp-border);
+  transition: background 0.1s, color 0.1s;
+  -webkit-app-region: no-drag;
+
+  &:hover {
+    background: var(--sp-surface-hover);
+    color: var(--sp-text);
+  }
+
+  &:active {
+    background: var(--sp-surface-active);
+  }
+}

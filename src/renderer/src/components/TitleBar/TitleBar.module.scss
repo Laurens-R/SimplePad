@@ -1,0 +1,66 @@
+.titleBar {
+  display: flex;
+  align-items: center;
+  height: var(--sp-titlebar-height);
+  background: var(--sp-titlebar-bg);
+  border-bottom: 1px solid var(--sp-border);
+  -webkit-app-region: drag;
+  user-select: none;
+  padding: 0 0 0 12px;
+}
+
+.appIcon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-right: 8px;
+  -webkit-app-region: no-drag;
+}
+
+.title {
+  flex: 1;
+  font-size: 12px;
+  color: var(--sp-text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.windowControls {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  margin-left: auto;
+  -webkit-app-region: no-drag;
+}
+
+.controlBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 100%;
+  color: var(--sp-winctrl-text);
+  transition: background 0.1s;
+
+  &:hover {
+    background: var(--sp-winctrl-hover);
+  }
+
+  &:active {
+    background: var(--sp-winctrl-active);
+  }
+}
+
+.closeBtn {
+  &:hover {
+    background: var(--sp-tab-close-hover);
+    color: var(--sp-tab-close-hover-text);
+  }
+
+  &:active {
+    background: var(--sp-danger-hover);
+    color: #fff;
+  }
+}

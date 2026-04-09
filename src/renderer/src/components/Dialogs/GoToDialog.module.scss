@@ -1,0 +1,77 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--sp-text-secondary);
+}
+
+.input {
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--sp-input-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-input-bg);
+  color: var(--sp-input-text);
+  font-size: 13px;
+  outline: none;
+
+  &:focus {
+    border-color: var(--sp-input-border-focus);
+    box-shadow: var(--sp-focus-ring);
+  }
+
+  /* Remove number spinner arrows */
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+  }
+}
+
+.error {
+  font-size: 12px;
+  color: var(--sp-danger);
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.btnPrimary {
+  height: 30px;
+  padding: 0 16px;
+  background: var(--sp-accent);
+  color: var(--sp-accent-text);
+  border-radius: var(--sp-radius);
+  font-size: 13px;
+  transition: background 0.08s;
+
+  &:hover {
+    background: var(--sp-accent-hover);
+  }
+
+  &:active {
+    background: var(--sp-accent-active);
+  }
+}
+
+.btnSecondary {
+  height: 30px;
+  padding: 0 16px;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-bg);
+  color: var(--sp-text);
+  font-size: 13px;
+  transition: background 0.08s;
+
+  &:hover {
+    background: var(--sp-surface-hover);
+  }
+}

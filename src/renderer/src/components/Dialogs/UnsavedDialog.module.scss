@@ -1,0 +1,67 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.message {
+  font-size: 14px;
+  color: var(--sp-text);
+  line-height: 1.5;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--sp-text-secondary);
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btnPrimary {
+  height: 30px;
+  padding: 0 16px;
+  background: var(--sp-accent);
+  color: var(--sp-accent-text);
+  border-radius: var(--sp-radius);
+  font-size: 13px;
+  transition: background 0.08s;
+
+  &:hover {
+    background: var(--sp-accent-hover);
+  }
+}
+
+.btnDanger {
+  height: 30px;
+  padding: 0 16px;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-bg);
+  color: var(--sp-text);
+  font-size: 13px;
+  transition: background 0.08s;
+
+  &:hover {
+    background: var(--sp-surface-hover);
+  }
+}
+
+.btnSecondary {
+  height: 30px;
+  padding: 0 16px;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-bg);
+  color: var(--sp-text);
+  font-size: 13px;
+  transition: background 0.08s;
+
+  &:hover {
+    background: var(--sp-surface-hover);
+  }
+}

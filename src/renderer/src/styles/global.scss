@@ -1,0 +1,233 @@
+/* ============================================================
+   SimplePad — Global Styles & CSS Custom Properties (Themes)
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* ── Light theme (Windows 11 Notepad) ─────────────────── */
+  --sp-bg: #faf9f8;
+  --sp-surface: #f3f3f3;
+  --sp-surface-hover: #ebebeb;
+  --sp-surface-active: #e1e1e1;
+  --sp-border: #e5e5e5;
+  --sp-text: #1b1b1b;
+  --sp-text-secondary: #616161;
+  --sp-text-disabled: #a5a5a5;
+  --sp-text-placeholder: #adadad;
+  --sp-accent: #0067c0;
+  --sp-accent-hover: #1071c9;
+  --sp-accent-active: #003e8a;
+  --sp-accent-text: #ffffff;
+  --sp-danger: #c42b1c;
+  --sp-danger-hover: #b52519;
+
+  /* Header (tab row + window controls combined) */
+  --sp-header-bg: #f3f3f3;
+  --sp-header-height: 36px;
+
+  /* Legacy alias used by TitleBar */
+  --sp-titlebar-bg: #f3f3f3;
+  --sp-titlebar-text: #1b1b1b;
+  --sp-titlebar-height: 36px;
+
+  /* Tabs */
+  --sp-tab-active-bg: #ffffff;
+  --sp-tab-active-text: #1b1b1b;
+  --sp-tab-inactive-bg: transparent;
+  --sp-tab-inactive-text: #616161;
+  --sp-tab-hover-bg: #e5e5e5;
+  --sp-tab-close-hover: #c42b1c;
+  --sp-tab-close-hover-text: #ffffff;
+  --sp-tab-accent: #0067c0;
+
+  /* Menu bar */
+  --sp-menubar-bg: #f3f3f3;
+  --sp-menubar-item-hover: #e5e5e5;
+  --sp-menubar-item-active: #d9d9d9;
+
+  /* Dropdown */
+  --sp-dropdown-bg: #ffffff;
+  --sp-dropdown-border: #d4d4d4;
+  --sp-dropdown-hover: #f0f0f0;
+  --sp-dropdown-shadow: 0 8px 16px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.06);
+
+  /* Editor */
+  --sp-editor-bg: #ffffff;
+  --sp-editor-text: #1b1b1b;
+  --sp-editor-caret: #1b1b1b;
+
+  /* Status bar */
+  --sp-statusbar-bg: #f3f3f3;
+  --sp-statusbar-text: #616161;
+  --sp-statusbar-hover: #e5e5e5;
+
+  /* Misc UI */
+  --sp-separator: #e5e5e5;
+  --sp-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --sp-radius: 4px;
+  --sp-scrollbar-thumb: rgba(0, 0, 0, 0.18);
+  --sp-scrollbar-thumb-hover: rgba(0, 0, 0, 0.30);
+  --sp-scrollbar-track: transparent;
+  --sp-focus-ring: 0 0 0 2px var(--sp-accent);
+
+  /* Input */
+  --sp-input-bg: #ffffff;
+  --sp-input-border: #bdbdbd;
+  --sp-input-border-focus: var(--sp-accent);
+  --sp-input-text: #1b1b1b;
+  --sp-input-placeholder: #adadad;
+
+  /* Dialog */
+  --sp-dialog-bg: #ffffff;
+  --sp-dialog-overlay: rgba(0, 0, 0, 0.3);
+
+  /* Window controls */
+  --sp-winctrl-hover: rgba(0, 0, 0, 0.06);
+  --sp-winctrl-active: rgba(0, 0, 0, 0.10);
+  --sp-winctrl-text: #1b1b1b;
+}
+
+[data-theme='dark'] {
+  /* ── Dark theme (Windows 11 Notepad) ──────────────────── */
+  --sp-bg: #1c1c1c;
+  --sp-surface: #272727;
+  --sp-surface-hover: #2d2d2d;
+  --sp-surface-active: #333333;
+  --sp-border: #2a2a2a;
+  --sp-text: #f3f3f3;
+  --sp-text-secondary: #9d9d9d;
+  --sp-text-disabled: #5a5a5a;
+  --sp-text-placeholder: #6b6b6b;
+  --sp-accent: #60cdff;
+  --sp-accent-hover: #78d6ff;
+  --sp-accent-active: #4ab8f0;
+  --sp-accent-text: #000000;
+  --sp-danger: #ff6b6b;
+  --sp-danger-hover: #ff4f4f;
+
+  --sp-header-bg: #1c1c1c;
+  --sp-header-height: 36px;
+
+  --sp-titlebar-bg: #1c1c1c;
+  --sp-titlebar-text: #f3f3f3;
+  --sp-titlebar-height: 36px;
+
+  --sp-tab-active-bg: #1f1f1f;
+  --sp-tab-active-text: #f3f3f3;
+  --sp-tab-inactive-bg: transparent;
+  --sp-tab-inactive-text: #9d9d9d;
+  --sp-tab-hover-bg: #282828;
+  --sp-tab-close-hover: #c42b1c;
+  --sp-tab-close-hover-text: #ffffff;
+  --sp-tab-accent: #60cdff;
+
+  --sp-menubar-bg: #1c1c1c;
+  --sp-menubar-item-hover: #2a2a2a;
+  --sp-menubar-item-active: #333333;
+
+  --sp-dropdown-bg: #272727;
+  --sp-dropdown-border: #383838;
+  --sp-dropdown-hover: #2d2d2d;
+  --sp-dropdown-shadow: 0 8px 20px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  --sp-editor-bg: #1f1f1f;
+  --sp-editor-text: #d4d4d4;
+  --sp-editor-caret: #aeafad;
+
+  --sp-statusbar-bg: #1c1c1c;
+  --sp-statusbar-text: #9d9d9d;
+  --sp-statusbar-hover: #2a2a2a;
+
+  --sp-separator: #2a2a2a;
+  --sp-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --sp-scrollbar-thumb: rgba(255, 255, 255, 0.16);
+  --sp-scrollbar-thumb-hover: rgba(255, 255, 255, 0.28);
+
+  --sp-input-bg: #2d2d2d;
+  --sp-input-border: #464646;
+  --sp-input-border-focus: var(--sp-accent);
+  --sp-input-text: #f3f3f3;
+  --sp-input-placeholder: #6b6b6b;
+
+  --sp-dialog-bg: #272727;
+  --sp-dialog-overlay: rgba(0, 0, 0, 0.55);
+
+  --sp-winctrl-hover: rgba(255, 255, 255, 0.06);
+  --sp-winctrl-active: rgba(255, 255, 255, 0.10);
+  --sp-winctrl-text: #f3f3f3;
+}
+
+/* ============================================================
+   HTML / Body
+   ============================================================ */
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+}
+
+body {
+  font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--sp-text);
+  background-color: var(--sp-bg);
+}
+
+/* ============================================================
+   Scrollbar styling
+   ============================================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sp-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sp-scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sp-scrollbar-thumb-hover);
+}
+
+/* ============================================================
+   Common resets
+   ============================================================ */
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+input {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* ============================================================
+   Utility: no text selection for UI chrome
+   ============================================================ */
+
+.no-select {
+  user-select: none;
+}

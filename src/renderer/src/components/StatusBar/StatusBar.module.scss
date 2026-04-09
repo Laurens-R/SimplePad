@@ -1,0 +1,58 @@
+.statusBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 22px;
+  padding: 0 12px;
+  background: var(--sp-statusbar-bg);
+  border-top: 1px solid var(--sp-border);
+  flex-shrink: 0;
+  font-size: 12px;
+  font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  color: var(--sp-statusbar-text);
+  user-select: none;
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.item {
+  padding: 0 8px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.itemBtn {
+  padding: 0 8px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  border-radius: 3px;
+  color: var(--sp-statusbar-text);
+  font-size: 12px;
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.1s, color 0.1s;
+
+  &:hover {
+    background: var(--sp-statusbar-hover);
+    color: var(--sp-text);
+  }
+}
+
+.pipe {
+  color: var(--sp-separator);
+  font-size: 12px;
+  line-height: 1;
+  flex-shrink: 0;
+  padding: 0 1px;
+}

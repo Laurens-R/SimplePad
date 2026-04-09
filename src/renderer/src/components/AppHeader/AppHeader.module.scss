@@ -1,0 +1,113 @@
+.header {
+  display: flex;
+  align-items: center;
+  height: var(--sp-header-height);
+  background: var(--sp-header-bg);
+  border-bottom: 1px solid var(--sp-border);
+  -webkit-app-region: drag;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+/* ── App icon ─────────────────────────────────────────────── */
+
+.appIcon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0 6px 0 12px;
+  -webkit-app-region: no-drag;
+  opacity: 0.9;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────── */
+
+.tabList {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-shrink: 1;
+  min-width: 0;
+  -webkit-app-region: no-drag;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ── New tab button ───────────────────────────────────────── */
+
+.newTabBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  color: var(--sp-text-secondary);
+  margin: 0 2px;
+  transition: background 0.1s, color 0.1s;
+  -webkit-app-region: no-drag;
+
+  &:hover {
+    background: var(--sp-tab-hover-bg);
+    color: var(--sp-text);
+  }
+
+  &:active {
+    background: var(--sp-surface-active);
+  }
+}
+
+/* ── Drag spacer ──────────────────────────────────────────── */
+
+.dragSpacer {
+  flex: 1;
+  height: 100%;
+  min-width: 0;
+  -webkit-app-region: drag;
+}
+
+/* ── Window controls ──────────────────────────────────────── */
+
+.windowControls {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  flex-shrink: 0;
+  -webkit-app-region: no-drag;
+}
+
+.controlBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 100%;
+  color: var(--sp-winctrl-text);
+  transition: background 0.1s;
+
+  &:hover {
+    background: var(--sp-winctrl-hover);
+  }
+
+  &:active {
+    background: var(--sp-winctrl-active);
+  }
+}
+
+.closeBtn {
+  &:hover {
+    background: #c42b1c;
+    color: #ffffff;
+  }
+
+  &:active {
+    background: #b52519;
+    color: #ffffff;
+  }
+}

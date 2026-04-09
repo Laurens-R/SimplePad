@@ -1,0 +1,81 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--sp-text-secondary);
+}
+
+.select {
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--sp-input-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-input-bg);
+  color: var(--sp-input-text);
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+
+  &:focus {
+    border-color: var(--sp-input-border-focus);
+    box-shadow: var(--sp-focus-ring);
+  }
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.previewLabel {
+  font-size: 12px;
+  color: var(--sp-text-secondary);
+}
+
+.previewText {
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius);
+  padding: 12px;
+  background: var(--sp-editor-bg);
+  color: var(--sp-editor-text);
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btnPrimary {
+  height: 30px;
+  padding: 0 20px;
+  background: var(--sp-accent);
+  color: var(--sp-accent-text);
+  border-radius: var(--sp-radius);
+  font-size: 13px;
+  transition: background 0.08s;
+
+  &:hover {
+    background: var(--sp-accent-hover);
+  }
+}
